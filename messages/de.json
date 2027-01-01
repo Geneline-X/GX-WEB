@@ -368,8 +368,10 @@
                 "tooLong": "Das sind mehr als 500 Zeichen. Versuchen Sie etwas Kürzeres.",
                 "credits": "Die Demo hat gerade keine Credits mehr. Versuchen Sie es später erneut.",
                 "busy": "Gerade probieren es viele aus. Warten Sie kurz und versuchen Sie es erneut.",
-                "failed": "Etwas ist schiefgelaufen. Versuchen Sie es erneut."
-            }
+                "failed": "Etwas ist schiefgelaufen. Versuchen Sie es erneut.",
+                "limit": "Sie haben Ihre Gratisversuche für heute genutzt. Kommen Sie morgen wieder oder sprechen Sie mit uns über API-Zugang."
+            },
+            "remaining": "{count, plural, =0 {Heute keine Gratisversuche mehr} one {Heute noch # Gratisversuch} other {Heute noch # Gratisversuche}}"
         }
     },
     "Pages": {

@@ -368,8 +368,10 @@
                 "tooLong": "Plus de 500 caractères. Essayez un texte plus court.",
                 "credits": "La démo n’a plus de crédits pour le moment. Réessayez plus tard.",
                 "busy": "Beaucoup de monde essaie en ce moment. Patientez un instant et réessayez.",
-                "failed": "Une erreur est survenue. Réessayez."
-            }
+                "failed": "Une erreur est survenue. Réessayez.",
+                "limit": "Vous avez utilisé vos essais gratuits du jour. Revenez demain, ou contactez-nous pour un accès à l’API."
+            },
+            "remaining": "{count, plural, =0 {Plus d’essai gratuit aujourd’hui} one {# essai gratuit restant aujourd’hui} other {# essais gratuits restants aujourd’hui}}"
         }
     },
     "Pages": {

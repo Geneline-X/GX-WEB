@@ -12,7 +12,7 @@ import styles from "./try-kayx.module.scss"
 type Mode = "speak" | "upload"
 type Output = "transcript" | "english" | "both"
 type Tab = "transcript" | "english" | "json"
-type Problem = "denied" | "unsupported" | "badFile" | "notConnected" | "tooLarge" | "tooLong" | "credits" | "busy" | "failed"
+type Problem = "denied" | "unsupported" | "badFile" | "notConnected" | "tooLarge" | "tooLong" | "credits" | "busy" | "failed" | "limit"
 type Result = { transcript: string; english: string; raw: unknown }
 
 const TABS: Record<Output, Tab[]> = {
@@ -67,6 +67,8 @@ export function TryKayX() {
   const [working, setWorking] = useState(false)
   const [result, setResult] = useState<Result | null>(null)
   const [failure, setFailure] = useState<Problem | null>(null)
+  // Free tries left today, as reported by the server (unknown until the first request).
+  const [remaining, setRemaining] = useState<number | null>(null)
   const fieldId = useId()
   const typed = text.trim() !== ""
   const tabs = TABS[output]
@@ -80,6 +82,7 @@ export function TryKayX() {
 
   const send = async () => {
     reset()
+    if (remaining === 0) return setFailure("limit")
     setWorking(true)
     try {
       let init: RequestInit
@@ -96,6 +99,7 @@ export function TryKayX() {
       }
       const res = await fetch("/api/kayx", init)
       const data = await res.json().catch(() => ({ problem: "failed" }))
+      if (typeof data.remaining === "number") setRemaining(data.remaining)
       if (res.ok) setResult(data)
       else setFailure(data.problem ?? "failed")
     } catch {
@@ -266,6 +270,7 @@ export function TryKayX() {
                 options={tabs.map((o) => ({ value: o, label: t(`tabs.${o}`) }))}
               />
             </fieldset>
+            {remaining !== null && <span className={styles.quota}>{t("remaining", { count: remaining })}</span>}
             <span className={styles.badge} translate="no">
               Kay-X
             </span>

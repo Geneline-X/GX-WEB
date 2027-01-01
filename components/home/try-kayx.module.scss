@@ -331,6 +331,14 @@
   gap: 10px;
 }
 
+// Free tries left, beside the badge.
+.quota {
+  margin-left: auto;
+  color: var(--fg-muted);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
 .badge {
   padding: 3px 8px;
   border-radius: 6px;

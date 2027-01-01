@@ -368,8 +368,10 @@
                 "tooLong": "Son más de 500 caracteres. Prueba con algo más corto.",
                 "credits": "La demo se ha quedado sin créditos por ahora. Inténtalo más tarde.",
                 "busy": "Mucha gente lo está probando ahora. Espera un momento y vuelve a intentarlo.",
-                "failed": "Algo salió mal. Inténtalo de nuevo."
-            }
+                "failed": "Algo salió mal. Inténtalo de nuevo.",
+                "limit": "Ya usaste tus pruebas gratis de hoy. Vuelve mañana o habla con nosotros sobre el acceso a la API."
+            },
+            "remaining": "{count, plural, =0 {No te quedan pruebas gratis hoy} one {Te queda # prueba gratis hoy} other {Te quedan # pruebas gratis hoy}}"
         }
     },
     "Pages": {

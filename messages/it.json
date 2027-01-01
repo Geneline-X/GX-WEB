@@ -368,8 +368,10 @@
                 "tooLong": "Sono più di 500 caratteri. Prova qualcosa di più breve.",
                 "credits": "La demo ha finito i crediti per ora. Riprova più tardi.",
                 "busy": "Molte persone lo stanno provando ora. Attendi un momento e riprova.",
-                "failed": "Qualcosa è andato storto. Riprova."
-            }
+                "failed": "Qualcosa è andato storto. Riprova.",
+                "limit": "Hai usato le prove gratuite di oggi. Torna domani, o parlaci dell’accesso all’API."
+            },
+            "remaining": "{count, plural, =0 {Nessuna prova gratuita rimasta oggi} one {# prova gratuita rimasta oggi} other {# prove gratuite rimaste oggi}}"
         }
     },
     "Pages": {

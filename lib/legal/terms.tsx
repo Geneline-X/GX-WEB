@@ -120,7 +120,7 @@ export function TermsBody() {
         <div>
           <p>Geneline-X Legal</p>
           <p>
-            <strong>Email:</strong> <a href="mailto:info@geneline-x.com">legal@geneline-x.com</a>
+            <strong>Email:</strong> <a href="mailto:info@geneline-x.net">info@geneline-x.net</a>
           </p>
         </div>
       </section>

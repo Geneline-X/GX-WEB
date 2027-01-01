@@ -16,7 +16,7 @@ export function PrivacyBody() {
         <h2>1. Introduction</h2>
         <p>
           Geneline-X ("we," "our," or "us") provides a suite of AI-powered intelligence platforms and infrastructure
-          services. This Privacy Policy applies to our website (geneline-x.com), our products including Synapse,
+          services. This Privacy Policy applies to our website (geneline-x.net), our products including Synapse,
           Kay-X, and our developer interfaces and APIs.
         </p>
         <p>
@@ -168,7 +168,7 @@ export function PrivacyBody() {
           <p>Geneline-X Legal Department</p>
           <p>Freetown, Sierra Leone</p>
           <p>
-            <strong>Email:</strong> <a href="mailto:info@geneline-x.com">info@geneline-x.com</a>
+            <strong>Email:</strong> <a href="mailto:info@geneline-x.net">info@geneline-x.net</a>
           </p>
         </div>
       </section>

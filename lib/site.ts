@@ -32,6 +32,6 @@ export const LOCALES = [
 ] as const
 
 export const CONTACT = {
-  email: "info@geneline-x.com",
+  email: "info@geneline-x.net",
   calendly: "https://calendly.com/baimbaemmanuel14/30min",
 } as const

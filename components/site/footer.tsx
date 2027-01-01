@@ -36,7 +36,6 @@ export function Footer() {
       links: [
         { label: t("footer.research"), href: "/blog" },
         { label: t("footer.developers"), href: "/developers" },
-        { label: t("footer.console"), href: "/console" },
         { label: t("footer.github"), href: EXTERNAL.github },
       ],
     },

@@ -146,9 +146,6 @@ export function Nav() {
           <Button href="/contact-us" variant="outline" size="sm" className={styles.contact}>
             {t("nav.contact")}
           </Button>
-          <Button href="/console" size="sm">
-            {t("nav.console")}
-          </Button>
           <button
             ref={menuBtn}
             type="button"

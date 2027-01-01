@@ -205,7 +205,6 @@
             "company": "公司",
             "developers": "开发者",
             "contact": "联系我们",
-            "console": "打开控制台",
             "menu": "菜单",
             "close": "关闭菜单",
             "home": "GenelineX 首页",
@@ -239,7 +238,6 @@
             "contact": "联系我们",
             "research": "研究",
             "developers": "开发者",
-            "console": "控制台",
             "privacy": "隐私政策",
             "terms": "服务条款",
             "rights": "保留所有权利。",
@@ -285,7 +283,7 @@
                 "curate": {
                     "title": "整理",
                     "body": "每段录音都会被转写，再由第二位母语者核对。",
-                    "cta": "在控制台中查看"
+                    "cta": "在 KACCP 上审核"
                 },
                 "train": {
                     "title": "训练",
@@ -371,106 +369,6 @@
                 "busy": "现在试用的人很多，请稍等片刻再试。",
                 "failed": "出了点问题，请重试。"
             }
-        }
-    },
-    "Console": {
-        "meta": {
-            "title": "控制台"
-        },
-        "shell": {
-            "workspace": "工作区",
-            "build": "构建",
-            "overview": "概览",
-            "datasets": "数据集",
-            "runs": "训练任务",
-            "playground": "试验场",
-            "back": "返回网站",
-            "nav": "控制台",
-            "dark": "切换到深色主题",
-            "light": "切换到浅色主题",
-            "menu": "打开导航",
-            "close": "关闭导航",
-            "sample": "尚未接入实时数据"
-        },
-        "empty": {
-            "title": "暂无数据",
-            "needs": "需要：{what}"
-        },
-        "overview": {
-            "title": "概览",
-            "desc": "整个工作区的语料规模、审核进度和模型质量。",
-            "tiles": {
-                "hours": "语料时长",
-                "clips": "录音片段",
-                "reviewed": "已审核",
-                "speakers": "说话人",
-                "bestWer": "最佳 WER"
-            },
-            "tileNeeds": "来自 KACCP 导出的工作区汇总数据",
-            "hoursChart": "各语言语料时长",
-            "hoursNeeds": "来自 KACCP 导出的各语言时长",
-            "werChart": "各训练任务的词错误率",
-            "werNeeds": "每个已完成训练任务的 WER",
-            "recent": "最近的训练任务",
-            "viewAll": "查看全部训练任务"
-        },
-        "datasets": {
-            "title": "数据集",
-            "desc": "语料库中的音频，按语言划分。",
-            "cols": {
-                "language": "语言",
-                "clips": "录音片段",
-                "hours": "时长",
-                "reviewed": "已审核",
-                "speakers": "说话人",
-                "updated": "更新时间"
-            },
-            "needs": "每种语言一行：录音片段、时长、审核比例、说话人和最近一次导出日期"
-        },
-        "runs": {
-            "title": "训练任务",
-            "desc": "训练和微调任务，按时间从新到旧排列。",
-            "cols": {
-                "run": "任务",
-                "model": "模型",
-                "language": "语言",
-                "status": "状态",
-                "started": "开始时间",
-                "duration": "时长"
-            },
-            "status": {
-                "queued": "排队中",
-                "running": "运行中",
-                "succeeded": "已成功",
-                "failed": "已失败"
-            },
-            "needs": "来自训练记录的任务 ID、模型、基础模型、语言、状态、WER、开始时间和时长"
-        },
-        "chart": {
-            "table": "显示表格",
-            "chart": "显示图表"
-        },
-        "playground": {
-            "title": "语音转文字试验场",
-            "desc": "录制或上传一段音频，用 Kay-X 转写。",
-            "language": "语言",
-            "input": "输入",
-            "output": "转写",
-            "record": "开始录音",
-            "stop": "停止录音",
-            "upload": "上传音频",
-            "transcribe": "转写",
-            "clear": "清除",
-            "idle": "用麦克风录音，或上传一个音频文件。",
-            "recording": "录音中",
-            "ready": "录音已就绪",
-            "duration": "时长",
-            "denied": "麦克风权限已被阻止。请在浏览器的网站设置中允许后重试。",
-            "unsupported": "此浏览器无法录音，请改为上传文件。",
-            "badFile": "无法将该文件读取为音频。请尝试 WAV、MP3、M4A 或 WebM 文件。",
-            "transcriptEmpty": "接入 Kay-X API 后，转写结果将显示在这里。",
-            "apiNeeds": "Kay-X API 的接口地址、API 密钥和请求格式",
-            "level": "输入音量"
         }
     },
     "Pages": {

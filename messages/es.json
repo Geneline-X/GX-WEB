@@ -205,7 +205,6 @@
             "company": "Empresa",
             "developers": "Desarrolladores",
             "contact": "Contacto",
-            "console": "Abrir consola",
             "menu": "Menú",
             "close": "Cerrar menú",
             "home": "Inicio de GenelineX",
@@ -239,7 +238,6 @@
             "contact": "Contacto",
             "research": "Investigación",
             "developers": "Desarrolladores",
-            "console": "Consola",
             "privacy": "Política de privacidad",
             "terms": "Términos del servicio",
             "rights": "Todos los derechos reservados.",
@@ -285,7 +283,7 @@
                 "curate": {
                     "title": "Curar",
                     "body": "Cada clip se transcribe y luego lo revisa un segundo hablante.",
-                    "cta": "Verlo en la consola"
+                    "cta": "Revisar en KACCP"
                 },
                 "train": {
                     "title": "Entrenar",
@@ -371,102 +369,6 @@
                 "busy": "Mucha gente lo está probando ahora. Espera un momento y vuelve a intentarlo.",
                 "failed": "Algo salió mal. Inténtalo de nuevo."
             }
-        }
-    },
-    "Console": {
-        "shell": {
-            "workspace": "Espacio de trabajo",
-            "build": "Crear",
-            "overview": "Resumen",
-            "datasets": "Conjuntos de datos",
-            "runs": "Entrenamientos",
-            "playground": "Zona de pruebas",
-            "back": "Volver al sitio",
-            "dark": "Cambiar a tema oscuro",
-            "light": "Cambiar a tema claro",
-            "menu": "Abrir navegación",
-            "close": "Cerrar navegación",
-            "sample": "Sin datos conectados"
-        },
-        "empty": {
-            "title": "Aún no hay datos",
-            "needs": "Necesita: {what}"
-        },
-        "overview": {
-            "title": "Resumen",
-            "desc": "Tamaño del corpus, avance de la revisión y calidad de los modelos en todo el espacio de trabajo.",
-            "tiles": {
-                "hours": "Horas de corpus",
-                "clips": "Clips",
-                "reviewed": "Revisados",
-                "speakers": "Hablantes",
-                "bestWer": "Mejor WER"
-            },
-            "tileNeeds": "los totales del espacio de trabajo de la exportación de KACCP",
-            "hoursChart": "Horas de corpus por idioma",
-            "hoursNeeds": "las horas por idioma de la exportación de KACCP",
-            "werChart": "Tasa de error de palabras por entrenamiento",
-            "werNeeds": "el WER de cada entrenamiento terminado",
-            "recent": "Entrenamientos recientes",
-            "viewAll": "Ver todos los entrenamientos"
-        },
-        "datasets": {
-            "title": "Conjuntos de datos",
-            "desc": "El audio del corpus, por idioma.",
-            "cols": {
-                "language": "Idioma",
-                "clips": "Clips",
-                "hours": "Horas",
-                "reviewed": "Revisados",
-                "speakers": "Hablantes",
-                "updated": "Actualizado"
-            },
-            "needs": "una fila por idioma: clips, horas, % revisado, hablantes y fecha de la última exportación"
-        },
-        "runs": {
-            "title": "Entrenamientos",
-            "desc": "Entrenamientos y ajustes, del más reciente al más antiguo.",
-            "cols": {
-                "run": "Entrenamiento",
-                "model": "Modelo",
-                "language": "Idioma",
-                "status": "Estado",
-                "started": "Inicio",
-                "duration": "Duración"
-            },
-            "status": {
-                "queued": "En cola",
-                "running": "En curso",
-                "succeeded": "Completado",
-                "failed": "Fallido"
-            },
-            "needs": "ID, modelo, modelo base, idioma, estado, WER, hora de inicio y duración del registro de entrenamientos"
-        },
-        "chart": {
-            "table": "Mostrar tabla",
-            "chart": "Mostrar gráfico"
-        },
-        "playground": {
-            "title": "Zona de pruebas de voz a texto",
-            "desc": "Graba o sube un clip y transcríbelo con Kay-X.",
-            "language": "Idioma",
-            "input": "Entrada",
-            "output": "Transcripción",
-            "record": "Empezar a grabar",
-            "stop": "Detener grabación",
-            "upload": "Subir audio",
-            "transcribe": "Transcribir",
-            "clear": "Borrar",
-            "idle": "Graba desde tu micrófono o sube un archivo de audio.",
-            "recording": "Grabando",
-            "ready": "Clip listo",
-            "duration": "Duración",
-            "denied": "El acceso al micrófono está bloqueado. Permítelo en la configuración del sitio de tu navegador y vuelve a intentarlo.",
-            "unsupported": "Este navegador no puede grabar audio. Sube un archivo en su lugar.",
-            "badFile": "No se pudo leer ese archivo como audio. Prueba con un archivo WAV, MP3, M4A o WebM.",
-            "transcriptEmpty": "Las transcripciones aparecerán aquí cuando la API de Kay-X esté conectada.",
-            "apiNeeds": "el endpoint de la API de Kay-X, una clave de API y el formato de las solicitudes",
-            "level": "Nivel de entrada"
         }
     },
     "Pages": {

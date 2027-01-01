@@ -205,7 +205,6 @@
             "company": "Entreprise",
             "developers": "Développeurs",
             "contact": "Contact",
-            "console": "Ouvrir la console",
             "menu": "Menu",
             "close": "Fermer le menu",
             "home": "Accueil GenelineX",
@@ -239,7 +238,6 @@
             "contact": "Contact",
             "research": "Recherche",
             "developers": "Développeurs",
-            "console": "Console",
             "privacy": "Politique de confidentialité",
             "terms": "Conditions d’utilisation",
             "rights": "Tous droits réservés.",
@@ -285,7 +283,7 @@
                 "curate": {
                     "title": "Organiser",
                     "body": "Chaque extrait est transcrit, puis vérifié par un second locuteur.",
-                    "cta": "Voir dans la console"
+                    "cta": "Relire sur KACCP"
                 },
                 "train": {
                     "title": "Entraîner",
@@ -371,102 +369,6 @@
                 "busy": "Beaucoup de monde essaie en ce moment. Patientez un instant et réessayez.",
                 "failed": "Une erreur est survenue. Réessayez."
             }
-        }
-    },
-    "Console": {
-        "shell": {
-            "workspace": "Espace de travail",
-            "build": "Créer",
-            "overview": "Vue d’ensemble",
-            "datasets": "Jeux de données",
-            "runs": "Entraînements",
-            "playground": "Bac à sable",
-            "back": "Retour au site",
-            "dark": "Passer au thème sombre",
-            "light": "Passer au thème clair",
-            "menu": "Ouvrir la navigation",
-            "close": "Fermer la navigation",
-            "sample": "Aucune donnée connectée"
-        },
-        "empty": {
-            "title": "Aucune donnée pour l’instant",
-            "needs": "Nécessite : {what}"
-        },
-        "overview": {
-            "title": "Vue d’ensemble",
-            "desc": "Taille du corpus, avancement de la relecture et qualité des modèles dans l’espace de travail.",
-            "tiles": {
-                "hours": "Heures de corpus",
-                "clips": "Extraits",
-                "reviewed": "Relus",
-                "speakers": "Locuteurs",
-                "bestWer": "Meilleur WER"
-            },
-            "tileNeeds": "les totaux de l’espace issus de l’export KACCP",
-            "hoursChart": "Heures de corpus par langue",
-            "hoursNeeds": "les heures par langue issues de l’export KACCP",
-            "werChart": "Taux d’erreur de mots par entraînement",
-            "werNeeds": "le WER de chaque entraînement terminé",
-            "recent": "Entraînements récents",
-            "viewAll": "Voir tous les entraînements"
-        },
-        "datasets": {
-            "title": "Jeux de données",
-            "desc": "L’audio du corpus, par langue.",
-            "cols": {
-                "language": "Langue",
-                "clips": "Extraits",
-                "hours": "Heures",
-                "reviewed": "Relus",
-                "speakers": "Locuteurs",
-                "updated": "Mis à jour"
-            },
-            "needs": "une ligne par langue : extraits, heures, % relus, locuteurs et date du dernier export"
-        },
-        "runs": {
-            "title": "Entraînements",
-            "desc": "Entraînements et affinages, du plus récent au plus ancien.",
-            "cols": {
-                "run": "Entraînement",
-                "model": "Modèle",
-                "language": "Langue",
-                "status": "Statut",
-                "started": "Démarré",
-                "duration": "Durée"
-            },
-            "status": {
-                "queued": "En file",
-                "running": "En cours",
-                "succeeded": "Réussi",
-                "failed": "Échoué"
-            },
-            "needs": "l’ID, le modèle, le modèle de base, la langue, le statut, le WER, l’heure de début et la durée issus du suivi d’entraînement"
-        },
-        "chart": {
-            "table": "Afficher le tableau",
-            "chart": "Afficher le graphique"
-        },
-        "playground": {
-            "title": "Bac à sable de reconnaissance vocale",
-            "desc": "Enregistrez ou importez un extrait et transcrivez-le avec Kay-X.",
-            "language": "Langue",
-            "input": "Entrée",
-            "output": "Transcription",
-            "record": "Démarrer l’enregistrement",
-            "stop": "Arrêter l’enregistrement",
-            "upload": "Importer un audio",
-            "transcribe": "Transcrire",
-            "clear": "Effacer",
-            "idle": "Enregistrez depuis votre micro ou importez un fichier audio.",
-            "recording": "Enregistrement",
-            "ready": "Extrait prêt",
-            "duration": "Durée",
-            "denied": "L’accès au micro est bloqué. Autorisez-le dans les paramètres du site de votre navigateur, puis réessayez.",
-            "unsupported": "Ce navigateur ne peut pas enregistrer d’audio. Importez plutôt un fichier.",
-            "badFile": "Ce fichier n’a pas pu être lu comme de l’audio. Essayez un fichier WAV, MP3, M4A ou WebM.",
-            "transcriptEmpty": "Les transcriptions apparaîtront ici une fois l’API Kay-X connectée.",
-            "apiNeeds": "le point d’accès de l’API Kay-X, une clé API et le format des requêtes",
-            "level": "Niveau d’entrée"
         }
     },
     "Pages": {

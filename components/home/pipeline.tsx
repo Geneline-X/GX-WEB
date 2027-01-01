@@ -11,7 +11,7 @@ import styles from "./pipeline.module.scss"
 // Photos: Unsplash License, credits in public/images/pipeline/CREDITS.md.
 const STEPS = [
   { key: "collect", href: EXTERNAL.kaccp },
-  { key: "curate", href: "/console/datasets" },
+  { key: "curate", href: EXTERNAL.kaccp },
   { key: "train", href: "/blog" },
   { key: "deploy", href: EXTERNAL.kayx },
 ] as const

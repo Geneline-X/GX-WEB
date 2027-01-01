@@ -205,7 +205,6 @@
             "company": "Company",
             "developers": "Developers",
             "contact": "Contact",
-            "console": "Open console",
             "menu": "Menu",
             "close": "Close menu",
             "home": "GenelineX home",
@@ -241,7 +240,6 @@
             "contact": "Contact",
             "research": "Research",
             "developers": "Developers",
-            "console": "Console",
             "github": "GitHub",
             "privacy": "Privacy policy",
             "terms": "Terms of service",
@@ -288,7 +286,7 @@
                 "curate": {
                     "title": "Curate",
                     "body": "Every clip is transcribed, then checked by a second speaker.",
-                    "cta": "See it in the console"
+                    "cta": "Review on KACCP"
                 },
                 "train": {
                     "title": "Train",
@@ -375,107 +373,6 @@
                 "busy": "Lots of people are trying this right now. Wait a moment and try again.",
                 "failed": "Something went wrong. Try again."
             }
-        }
-    },
-    "Console": {
-        "meta": {
-            "title": "Console"
-        },
-        "shell": {
-            "workspace": "Workspace",
-            "build": "Build",
-            "overview": "Overview",
-            "datasets": "Datasets",
-            "runs": "Model runs",
-            "playground": "Playground",
-            "back": "Back to site",
-            "nav": "Console",
-            "dark": "Switch to dark theme",
-            "light": "Switch to light theme",
-            "menu": "Open navigation",
-            "close": "Close navigation",
-            "sample": "No live data connected"
-        },
-        "empty": {
-            "title": "No data yet",
-            "needs": "Needs: {what}"
-        },
-        "overview": {
-            "title": "Overview",
-            "desc": "Corpus size, review progress and model quality across the workspace.",
-            "tiles": {
-                "hours": "Corpus hours",
-                "clips": "Clips",
-                "reviewed": "Reviewed",
-                "speakers": "Speakers",
-                "bestWer": "Best WER"
-            },
-            "tileNeeds": "workspace totals from the KACCP export",
-            "hoursChart": "Corpus hours by language",
-            "hoursNeeds": "hours per language from the KACCP export",
-            "werChart": "Word error rate by run",
-            "werNeeds": "WER for each finished training run",
-            "recent": "Recent runs",
-            "viewAll": "View all runs"
-        },
-        "datasets": {
-            "title": "Datasets",
-            "desc": "Audio in the corpus, by language.",
-            "cols": {
-                "language": "Language",
-                "clips": "Clips",
-                "hours": "Hours",
-                "reviewed": "Reviewed",
-                "speakers": "Speakers",
-                "updated": "Updated"
-            },
-            "needs": "one row per language: clips, hours, reviewed %, speakers and last export date"
-        },
-        "runs": {
-            "title": "Model runs",
-            "desc": "Training and fine-tuning runs, newest first.",
-            "cols": {
-                "run": "Run",
-                "model": "Model",
-                "language": "Language",
-                "status": "Status",
-                "wer": "WER",
-                "started": "Started",
-                "duration": "Duration"
-            },
-            "status": {
-                "queued": "Queued",
-                "running": "Running",
-                "succeeded": "Succeeded",
-                "failed": "Failed"
-            },
-            "needs": "run ID, model, base model, language, status, WER, start time and duration from the training tracker"
-        },
-        "chart": {
-            "table": "Show table",
-            "chart": "Show chart"
-        },
-        "playground": {
-            "title": "Speech-to-text playground",
-            "desc": "Record or upload a clip and transcribe it with Kay-X.",
-            "language": "Language",
-            "input": "Input",
-            "output": "Transcript",
-            "record": "Start recording",
-            "stop": "Stop recording",
-            "upload": "Upload audio",
-            "transcribe": "Transcribe",
-            "clear": "Clear",
-            "idle": "Record from your microphone or upload an audio file.",
-            "recording": "Recording",
-            "ready": "Clip ready",
-            "duration": "Duration",
-            "denied": "Microphone access is blocked. Allow it in your browser’s site settings, then try again.",
-            "unsupported": "This browser can’t record audio. Upload a file instead.",
-            "badFile": "That file couldn’t be read as audio. Try a WAV, MP3, M4A or WebM file.",
-            "transcriptEmpty": "Transcripts appear here once the Kay-X API is connected.",
-            "apiNeeds": "the Kay-X API endpoint, an API key and the request format",
-            "level": "Input level"
         }
     },
     "Pages": {

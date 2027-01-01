@@ -4,15 +4,16 @@ import { EXTERNAL, PRODUCTS } from "@/lib/site"
 import { Logo } from "./logo"
 import { LocaleSelect } from "./locale-select"
 import { CookieSettings } from "./cookie-settings"
+import { SocialIcon } from "./social-icon"
 import styles from "./footer.module.scss"
 
 const SOCIAL = [
-  { name: "LinkedIn", href: EXTERNAL.linkedin },
-  { name: "X", href: EXTERNAL.x },
-  { name: "GitHub", href: EXTERNAL.github },
-  { name: "Facebook", href: EXTERNAL.facebook },
-  { name: "TikTok", href: EXTERNAL.tiktok },
-]
+  { key: "linkedin", name: "LinkedIn", href: EXTERNAL.linkedin },
+  { key: "x", name: "X", href: EXTERNAL.x },
+  { key: "github", name: "GitHub", href: EXTERNAL.github },
+  { key: "facebook", name: "Facebook", href: EXTERNAL.facebook },
+  { key: "tiktok", name: "TikTok", href: EXTERNAL.tiktok },
+] as const
 
 export function Footer() {
   const t = useTranslations("Site")
@@ -97,9 +98,9 @@ export function Footer() {
         <ul className={styles.social} aria-label={t("footer.social")}>
           {SOCIAL.map((s) => (
             <li key={s.name}>
-              <a href={s.href} target="_blank" rel="noreferrer" className="t-mono">
-                {s.name}
-                <span className="sr-only"> (opens in a new tab)</span>
+              <a href={s.href} target="_blank" rel="noreferrer" title={s.name}>
+                <SocialIcon name={s.key} />
+                <span className="sr-only">{s.name} (opens in a new tab)</span>
               </a>
             </li>
           ))}

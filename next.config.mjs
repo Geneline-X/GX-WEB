@@ -10,6 +10,9 @@ const nextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  // Render <title>/<meta> in the head for every visitor instead of streaming them
+  // after load, so audits like Lighthouse see them in dev too (pages are static in prod).
+  htmlLimitedBots: /.*/,
   sassOptions: {
     loadPaths: [path.join(root, "styles")],
   },

@@ -214,6 +214,7 @@ export function TryKayX() {
               ref={file}
               type="file"
               accept="audio/*"
+              aria-label={t("upload")}
               className="sr-only"
               tabIndex={-1}
               onChange={(e) => {

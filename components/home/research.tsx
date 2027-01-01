@@ -17,6 +17,8 @@ const mainTitle = (title: string) => title.split(": ")[0]
 /** `bare` drops the section header, for the research page which has its own. */
 export function Research({ bare = false }: { bare?: boolean }) {
   const t = useTranslations("Home.research")
+  // Without the section's h2, post titles sit directly under the page's h1.
+  const PostTitle = bare ? "h2" : "h3"
   return (
     <section className={styles.section} aria-labelledby={bare ? undefined : "research-title"}>
       <Container>
@@ -37,12 +39,12 @@ export function Research({ bare = false }: { bare?: boolean }) {
                 <p className={`t-mono ${styles.meta}`}>
                   {t("paper", { n: String(i + 1).padStart(2, "0") })} · {post.date}
                 </p>
-                <h3 className={styles.postTitle}>
+                <PostTitle className={styles.postTitle}>
                   <a href={post.externalUrl} target="_blank" rel="noreferrer" className={styles.link}>
                     {mainTitle(post.title)}
                     <span className="sr-only"> ({t("read")}, opens in a new tab)</span>
                   </a>
-                </h3>
+                </PostTitle>
                 <div className={styles.foot}>
                   <p className={styles.summary}>{post.summary}</p>
                   <span className={`t-mono ${styles.more}`} aria-hidden="true">

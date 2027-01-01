@@ -568,5 +568,43 @@
                 "lead": "Bitte lesen Sie diese Bedingungen sorgfältig, bevor Sie unsere Dienste nutzen. Mit der Nutzung von GenelineX stimmen Sie ihnen zu."
             }
         }
+    },
+    "Meta": {
+        "site": {
+            "title": "GenelineX | KI-Schnittstellen für Afrika",
+            "description": "GenelineX baut Sprachschnittstellen für afrikanische Apps. Mit Synapse bedienen Menschen ihre Apps auf Krio und in anderen afrikanischen Sprachen, angetrieben von der Sprach-KI Kay-X."
+        },
+        "company": {
+            "title": "Unternehmen",
+            "description": "GenelineX ist ein in Freetown, Sierra Leone, gegründetes KI-Unternehmen, das KI-Schnittstellen in afrikanischen Sprachen baut."
+        },
+        "solutions": {
+            "title": "Lösungen",
+            "description": "Sprachschnittstellen für Gesundheit, Bildung, Verwaltung, Versicherungen und Logistik, auf Krio und in anderen lokalen Sprachen."
+        },
+        "developers": {
+            "title": "Entwickler",
+            "description": "APIs für Spracherkennung und Sprachschnittstellen in afrikanischen Sprachen. Tragen Sie sich für den frühen Zugang ein."
+        },
+        "blog": {
+            "title": "Forschung",
+            "description": "Technische Beiträge des GenelineX-Teams zu Sprache, Spracherkennung und effizienter KI für ressourcenarme Sprachen."
+        },
+        "events": {
+            "title": "Veranstaltungen",
+            "description": "Workshops, Hackathons und Vorträge von GenelineX und der Community, die KI in afrikanischen Sprachen baut."
+        },
+        "contact": {
+            "title": "Kontakt",
+            "description": "Buchen Sie 30 Minuten mit dem GenelineX-Team, um Synapse oder Kay-X mit Ihrem Material zu sehen oder ein Projekt zu planen."
+        },
+        "privacy": {
+            "title": "Datenschutzerklärung",
+            "description": "Wie GenelineX Ihre personenbezogenen Daten erhebt, nutzt und schützt."
+        },
+        "terms": {
+            "title": "Nutzungsbedingungen",
+            "description": "Bedingungen für die Nutzung der Produkte und Dienste von GenelineX."
+        }
     }
 }

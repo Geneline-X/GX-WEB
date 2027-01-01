@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import { useTranslations } from "next-intl"
 import { Container } from "@/components/ds/primitives"
 import { Button } from "@/components/ds/button"
@@ -6,10 +7,15 @@ import { rich } from "@/components/ds/rich"
 import { PageHero } from "@/components/pages/page-hero"
 import { CONTACT } from "@/lib/site"
 import styles from "@/components/pages/pages.module.scss"
+import { use } from "react"
+import { setRequestLocale } from "next-intl/server"
 
-export const metadata: Metadata = { title: "Events" }
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  return pageMetadata((await params).locale, "events", "/events")
+}
 
-export default function EventsPage() {
+export default function EventsPage({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale)
   const t = useTranslations("Pages.events")
   return (
     <>

@@ -568,5 +568,43 @@
                 "lead": "Lee estos términos con atención antes de usar nuestros servicios. Al usar GenelineX, los aceptas."
             }
         }
+    },
+    "Meta": {
+        "site": {
+            "title": "GenelineX | Interfaces de IA para África",
+            "description": "GenelineX crea interfaces de voz para apps africanas. Synapse permite usar las apps de siempre hablando krio y otros idiomas africanos, con la IA de voz de Kay-X."
+        },
+        "company": {
+            "title": "Empresa",
+            "description": "GenelineX es una empresa de IA fundada en Freetown, Sierra Leona, que crea interfaces de IA en idiomas africanos."
+        },
+        "solutions": {
+            "title": "Soluciones",
+            "description": "Interfaces de voz para salud, educación, gobierno, seguros y logística, en krio y otros idiomas locales."
+        },
+        "developers": {
+            "title": "Desarrolladores",
+            "description": "API de voz e interfaces de voz para idiomas africanos. Únete a la lista de espera para el acceso anticipado."
+        },
+        "blog": {
+            "title": "Investigación",
+            "description": "Artículos técnicos del equipo de GenelineX sobre voz, lenguaje e IA eficiente para idiomas con pocos recursos."
+        },
+        "events": {
+            "title": "Eventos",
+            "description": "Talleres, hackathons y charlas de GenelineX y de la comunidad que construye IA en idiomas africanos."
+        },
+        "contact": {
+            "title": "Contacto",
+            "description": "Reserva 30 minutos con el equipo de GenelineX para ver Synapse o Kay-X con tu propio material, o para planificar un proyecto."
+        },
+        "privacy": {
+            "title": "Política de privacidad",
+            "description": "Cómo GenelineX recopila, usa y protege tus datos personales."
+        },
+        "terms": {
+            "title": "Términos del servicio",
+            "description": "Términos y condiciones de uso de los productos y servicios de GenelineX."
+        }
     }
 }

@@ -1,3 +1,6 @@
+/** Canonical origin for metadata, the sitemap and robots.txt. Server-only; set SITE_URL per deployment. */
+export const SITE_URL = process.env.SITE_URL ?? "https://geneline-x.net"
+
 export const EXTERNAL = {
   kaccp: "https://kaccp.vercel.app",
   kayx: "https://kay-x-entreprise.vercel.app",

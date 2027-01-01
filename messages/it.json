@@ -568,5 +568,43 @@
                 "lead": "Leggi attentamente questi termini prima di usare i nostri servizi. Usando GenelineX, li accetti."
             }
         }
+    },
+    "Meta": {
+        "site": {
+            "title": "GenelineX | Interfacce IA per l’Africa",
+            "description": "GenelineX crea interfacce vocali per le app africane. Synapse permette di usare le app di sempre parlando krio e altre lingue africane, grazie all’IA vocale Kay-X."
+        },
+        "company": {
+            "title": "Azienda",
+            "description": "GenelineX è un’azienda di IA fondata a Freetown, in Sierra Leone, che crea interfacce IA nelle lingue africane."
+        },
+        "solutions": {
+            "title": "Soluzioni",
+            "description": "Interfacce vocali per sanità, istruzione, pubblica amministrazione, assicurazioni e logistica, in krio e in altre lingue locali."
+        },
+        "developers": {
+            "title": "Sviluppatori",
+            "description": "API per il parlato e le interfacce vocali nelle lingue africane. Iscriviti alla lista d’attesa per l’accesso anticipato."
+        },
+        "blog": {
+            "title": "Ricerca",
+            "description": "Articoli tecnici del team GenelineX su parlato, linguaggio e IA efficiente per le lingue con poche risorse."
+        },
+        "events": {
+            "title": "Eventi",
+            "description": "Workshop, hackathon e talk di GenelineX e della comunità che costruisce IA nelle lingue africane."
+        },
+        "contact": {
+            "title": "Contatti",
+            "description": "Prenota 30 minuti con il team GenelineX per vedere Synapse o Kay-X sui tuoi materiali, o per pianificare un progetto."
+        },
+        "privacy": {
+            "title": "Informativa sulla privacy",
+            "description": "Come GenelineX raccoglie, usa e protegge i tuoi dati personali."
+        },
+        "terms": {
+            "title": "Termini di servizio",
+            "description": "Termini e condizioni d’uso dei prodotti e servizi GenelineX."
+        }
     }
 }

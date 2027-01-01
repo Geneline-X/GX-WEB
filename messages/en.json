@@ -572,5 +572,43 @@
                 "lead": "Please read these terms carefully before using our services. By using GenelineX, you agree to them."
             }
         }
+    },
+    "Meta": {
+        "site": {
+            "title": "GenelineX | AI interfaces for Africa",
+            "description": "GenelineX builds voice interfaces for African apps. Synapse lets people use the apps they already have by speaking Krio and other African languages, powered by Kay-X speech AI."
+        },
+        "company": {
+            "title": "Company",
+            "description": "GenelineX is an African-founded AI company from Freetown, Sierra Leone, building AI interfaces in African languages."
+        },
+        "solutions": {
+            "title": "Solutions",
+            "description": "Voice interfaces for healthcare, education, government, insurance and logistics, in Krio and other local languages."
+        },
+        "developers": {
+            "title": "Developers",
+            "description": "Speech and voice-interface APIs for African languages. Join the waitlist for early access."
+        },
+        "blog": {
+            "title": "Research",
+            "description": "Technical writing from the GenelineX team on speech, language and efficient AI for low-resource languages."
+        },
+        "events": {
+            "title": "Events",
+            "description": "Workshops, hackathons and talks from GenelineX and the community building AI in African languages."
+        },
+        "contact": {
+            "title": "Contact",
+            "description": "Book 30 minutes with the GenelineX team to see Synapse or Kay-X on your own material, or to plan a project."
+        },
+        "privacy": {
+            "title": "Privacy policy",
+            "description": "How GenelineX collects, uses and protects your personal data."
+        },
+        "terms": {
+            "title": "Terms of service",
+            "description": "Terms and conditions for using GenelineX products and services."
+        }
     }
 }

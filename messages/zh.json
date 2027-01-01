@@ -568,5 +568,43 @@
                 "lead": "使用我们的服务前，请仔细阅读这些条款。使用 GenelineX 即表示你同意这些条款。"
             }
         }
+    },
+    "Meta": {
+        "site": {
+            "title": "GenelineX | 为非洲打造的 AI 界面",
+            "description": "GenelineX 为非洲的应用打造语音交互。借助 Synapse，人们可以用克里奥语等非洲语言直接操控已有的应用，背后由 Kay-X 语音 AI 驱动。"
+        },
+        "company": {
+            "title": "公司",
+            "description": "GenelineX 是一家创立于塞拉利昂弗里敦的 AI 公司，专注打造非洲语言的 AI 交互界面。"
+        },
+        "solutions": {
+            "title": "解决方案",
+            "description": "面向医疗、教育、政府、保险和物流的语音交互，支持克里奥语及其他本地语言。"
+        },
+        "developers": {
+            "title": "开发者",
+            "description": "面向非洲语言的语音与语音交互 API。加入候补名单，抢先体验。"
+        },
+        "blog": {
+            "title": "研究",
+            "description": "GenelineX 团队关于语音、语言以及面向低资源语言的高效 AI 的技术文章。"
+        },
+        "events": {
+            "title": "活动",
+            "description": "GenelineX 与非洲语言 AI 社区的工作坊、黑客松和讲座。"
+        },
+        "contact": {
+            "title": "联系我们",
+            "description": "与 GenelineX 团队预约 30 分钟，用你自己的材料体验 Synapse 或 Kay-X，或规划一个项目。"
+        },
+        "privacy": {
+            "title": "隐私政策",
+            "description": "GenelineX 如何收集、使用和保护你的个人数据。"
+        },
+        "terms": {
+            "title": "服务条款",
+            "description": "使用 GenelineX 产品和服务的条款与条件。"
+        }
     }
 }

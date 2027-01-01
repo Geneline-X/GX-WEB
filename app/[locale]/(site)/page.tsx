@@ -5,8 +5,11 @@ import { Pipeline } from "@/components/home/pipeline"
 import { Stack } from "@/components/home/stack"
 import { Research } from "@/components/home/research"
 import { Closing } from "@/components/home/closing"
+import { use } from "react"
+import { setRequestLocale } from "next-intl/server"
 
-export default function HomePage() {
+export default function HomePage({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale)
   return (
     <>
       <Hero />

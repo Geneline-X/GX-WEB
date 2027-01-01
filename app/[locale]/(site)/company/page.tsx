@@ -1,18 +1,24 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import { useTranslations } from "next-intl"
 import { Container } from "@/components/ds/primitives"
 import { rich } from "@/components/ds/rich"
 import { Reveal } from "@/components/motion/reveal"
 import { PageHero } from "@/components/pages/page-hero"
 import styles from "@/components/pages/pages.module.scss"
+import { use } from "react"
+import { setRequestLocale } from "next-intl/server"
 
-export const metadata: Metadata = { title: "Company" }
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  return pageMetadata((await params).locale, "company", "/company")
+}
 
 type Milestone = { year: string; title: string; body: string }
 const PRINCIPLES = ["mission", "vision", "approach"] as const
 const NUMBERS = ["products", "languages", "clients", "team"] as const
 
-export default function CompanyPage() {
+export default function CompanyPage({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale)
   const t = useTranslations("Pages.company")
   const empty = useTranslations("Pages.company.empty")
   const timeline = t.raw("timeline") as Milestone[]

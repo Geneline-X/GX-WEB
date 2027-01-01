@@ -1,4 +1,5 @@
 import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/seo"
 import { useTranslations } from "next-intl"
 import { Container, Tag } from "@/components/ds/primitives"
 import { Button } from "@/components/ds/button"
@@ -6,12 +7,17 @@ import { rich } from "@/components/ds/rich"
 import { Reveal } from "@/components/motion/reveal"
 import { PageHero } from "@/components/pages/page-hero"
 import styles from "@/components/pages/pages.module.scss"
+import { use } from "react"
+import { setRequestLocale } from "next-intl/server"
 
-export const metadata: Metadata = { title: "Solutions" }
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
+  return pageMetadata((await params).locale, "solutions", "/solutions")
+}
 
 type UseCase = { category: string; title: string; body: string; product: string; features: string[] }
 
-export default function SolutionsPage() {
+export default function SolutionsPage({ params }: { params: Promise<{ locale: string }> }) {
+  setRequestLocale(use(params).locale)
   const t = useTranslations("Pages.solutions")
   const items = t.raw("items") as UseCase[]
 

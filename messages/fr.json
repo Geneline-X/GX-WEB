@@ -568,5 +568,43 @@
                 "lead": "Veuillez lire attentivement ces conditions avant d’utiliser nos services. En utilisant GenelineX, vous les acceptez."
             }
         }
+    },
+    "Meta": {
+        "site": {
+            "title": "GenelineX | Des interfaces IA pour l’Afrique",
+            "description": "GenelineX crée des interfaces vocales pour les applications africaines. Synapse permet d’utiliser ses applications en parlant krio et d’autres langues africaines, grâce à l’IA vocale Kay-X."
+        },
+        "company": {
+            "title": "Entreprise",
+            "description": "GenelineX est une entreprise d’IA fondée à Freetown, en Sierra Leone, qui crée des interfaces IA dans les langues africaines."
+        },
+        "solutions": {
+            "title": "Solutions",
+            "description": "Des interfaces vocales pour la santé, l’éducation, le secteur public, l’assurance et la logistique, en krio et dans d’autres langues locales."
+        },
+        "developers": {
+            "title": "Développeurs",
+            "description": "Des API de reconnaissance vocale et d’interfaces vocales pour les langues africaines. Inscrivez-vous pour un accès anticipé."
+        },
+        "blog": {
+            "title": "Recherche",
+            "description": "Articles techniques de l’équipe GenelineX sur la parole, le langage et une IA efficace pour les langues peu dotées."
+        },
+        "events": {
+            "title": "Événements",
+            "description": "Ateliers, hackathons et conférences de GenelineX et de la communauté qui construit l’IA en langues africaines."
+        },
+        "contact": {
+            "title": "Contact",
+            "description": "Réservez 30 minutes avec l’équipe GenelineX pour voir Synapse ou Kay-X sur vos contenus, ou pour planifier un projet."
+        },
+        "privacy": {
+            "title": "Politique de confidentialité",
+            "description": "Comment GenelineX collecte, utilise et protège vos données personnelles."
+        },
+        "terms": {
+            "title": "Conditions d’utilisation",
+            "description": "Les conditions d’utilisation des produits et services GenelineX."
+        }
     }
 }

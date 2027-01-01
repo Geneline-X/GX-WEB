@@ -230,7 +230,7 @@
             }
         },
         "footer": {
-            "tagline": "African-founded AI company building the data, models and APIs for African languages.",
+            "tagline": "African-founded AI company building voice interfaces for the apps people already use, in their own language.",
             "products": "Products",
             "company": "Company",
             "resources": "Resources",
@@ -296,7 +296,7 @@
                 },
                 "deploy": {
                     "title": "Deploy",
-                    "body": "Models ship behind the Kay-X API and inside our products.",
+                    "body": "Models ship behind the Kay-X API and inside Synapse.",
                     "cta": "Try Kay-X"
                 }
             },
@@ -329,7 +329,7 @@
             "paper": "Paper {n}"
         },
         "cta": {
-            "title": "<serifi>Kushɛ.</serifi> Let’s teach AI your language.",
+            "title": "<serifi>Kushɛ.</serifi> Let’s give your app a voice.",
             "body": "Kushɛ is hello in Krio. Tell us which language you work in and what you want to build.",
             "primary": "Talk to us",
             "secondary": "Contribute to KACCP"
@@ -380,11 +380,11 @@
         "company": {
             "eyebrow": "Company",
             "title": "<serif>Founded in</serif> Freetown, Sierra Leone",
-            "lead": "GenelineX is an African-founded AI company building the data, models and APIs that let software understand African languages.",
+            "lead": "GenelineX is an African-founded AI company building AI interfaces: voice control for the apps people already use, in the languages they speak, starting with Krio.",
             "principles": {
                 "mission": {
                     "title": "Mission",
-                    "body": "To build AI infrastructure that empowers African businesses and developers to create world-class intelligent applications."
+                    "body": "To let people across Africa use technology by speaking their own language."
                 },
                 "vision": {
                     "title": "Vision",
@@ -420,7 +420,11 @@
                 "clients": "Organisations served",
                 "team": "Team members"
             },
-            "numbersNeeds": "confirmed, current figures for each of these"
+            "numbersNeeds": "confirmed, current figures for each of these",
+            "empty": {
+                "title": "No data yet",
+                "needs": "Needs: {what}"
+            }
         },
         "solutions": {
             "eyebrow": "Solutions",
@@ -500,7 +504,7 @@
         },
         "contact": {
             "eyebrow": "Contact",
-            "title": "<serif>Let’s talk about</serif> your language",
+            "title": "<serif>Let’s talk about</serif> your app",
             "lead": "Book 30 minutes with the team. Bring a use case, a dataset, or just a question.",
             "reasons": [
                 {
@@ -509,7 +513,7 @@
                 },
                 {
                     "title": "Plan a project",
-                    "body": "Scope a speech or language project for your organisation."
+                    "body": "Scope a voice interface or speech project for your organisation."
                 },
                 {
                     "title": "Partner on data",
@@ -539,7 +543,7 @@
         "developers": {
             "eyebrow": "Developers",
             "title": "<serif>The developer platform is</serif> coming soon",
-            "lead": "APIs for speech, documents and retrieval in African languages, with docs and API keys. We’re getting them ready.",
+            "lead": "APIs for speech and voice interfaces in African languages, with docs and API keys. We’re getting them ready.",
             "waitlist": {
                 "title": "Join the waitlist for early access",
                 "body": "Leave your email and what you’re building. We’ll write to you when the API opens.",

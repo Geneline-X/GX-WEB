@@ -228,7 +228,7 @@
             }
         },
         "footer": {
-            "tagline": "一家创立于非洲的 AI 公司，为非洲语言构建数据、模型和 API。",
+            "tagline": "源自非洲的 AI 公司，为人们已在使用的应用打造语音交互，用他们自己的语言。",
             "products": "产品",
             "company": "公司",
             "resources": "资源",
@@ -293,7 +293,7 @@
                 },
                 "deploy": {
                     "title": "部署",
-                    "body": "模型通过 Kay-X API 提供服务，并内置于我们的产品中。",
+                    "body": "模型通过 Kay-X API 提供服务，并内置于 Synapse。",
                     "cta": "试用 Kay-X"
                 }
             },
@@ -326,7 +326,7 @@
             "paper": "论文 {n}"
         },
         "cta": {
-            "title": "<serifi>Kushɛ.</serifi> 让 AI 学会你的语言。",
+            "title": "<serifi>Kushɛ.</serifi> 让你的应用开口说话。",
             "body": "Kushɛ 在克里奥语里是“你好”。告诉我们你使用哪种语言、想构建什么。",
             "primary": "联系我们",
             "secondary": "为 KACCP 做贡献"
@@ -376,11 +376,11 @@
         "company": {
             "eyebrow": "公司",
             "title": "<serif>创立于</serif>塞拉利昂弗里敦",
-            "lead": "GenelineX 是一家创立于非洲的 AI 公司，构建让软件理解非洲语言的数据、模型和 API。",
+            "lead": "GenelineX 是一家源自非洲的 AI 公司，专注打造 AI 交互界面：用人们自己的语言，语音操控他们已在使用的应用，从克里奥语开始。",
             "principles": {
                 "mission": {
                     "title": "使命",
-                    "body": "打造 AI 基础设施，帮助非洲企业和开发者构建世界一流的智能应用。"
+                    "body": "让非洲的每个人都能用自己的语言，通过语音使用科技。"
                 },
                 "vision": {
                     "title": "愿景",
@@ -416,7 +416,11 @@
                 "clients": "服务的机构",
                 "team": "团队成员"
             },
-            "numbersNeeds": "以上每一项经过确认的最新数据"
+            "numbersNeeds": "以上每一项经过确认的最新数据",
+            "empty": {
+                "title": "暂无数据",
+                "needs": "需要：{what}"
+            }
         },
         "solutions": {
             "eyebrow": "解决方案",
@@ -496,7 +500,7 @@
         },
         "contact": {
             "eyebrow": "联系我们",
-            "title": "<serif>聊聊</serif>你的语言",
+            "title": "<serif>聊聊</serif>你的应用",
             "lead": "与团队预约 30 分钟。带上一个使用场景、一份数据集，或只是一个问题。",
             "reasons": [
                 {
@@ -505,7 +509,7 @@
                 },
                 {
                     "title": "规划项目",
-                    "body": "为你的机构规划语音或语言项目。"
+                    "body": "为你的组织规划语音交互或语音识别项目。"
                 },
                 {
                     "title": "数据合作",
@@ -535,7 +539,7 @@
         "developers": {
             "eyebrow": "开发者",
             "title": "<serif>开发者平台</serif>即将上线",
-            "lead": "面向非洲语言的语音、文档和检索 API，配有文档和 API 密钥。我们正在准备中。",
+            "lead": "面向非洲语言的语音与语音交互 API，附带文档和 API 密钥。我们正在准备中。",
             "waitlist": {
                 "title": "加入候补名单，抢先体验",
                 "body": "留下你的邮箱和你正在构建的项目。API 开放时我们会第一时间通知你。",

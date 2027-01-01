@@ -228,7 +228,7 @@
             }
         },
         "footer": {
-            "tagline": "In Afrika gegründetes KI-Unternehmen, das Daten, Modelle und APIs für afrikanische Sprachen entwickelt.",
+            "tagline": "In Afrika gegründetes KI-Unternehmen, das Sprachschnittstellen für die Apps baut, die Menschen schon nutzen, in ihrer eigenen Sprache.",
             "products": "Produkte",
             "company": "Unternehmen",
             "resources": "Ressourcen",
@@ -293,7 +293,7 @@
                 },
                 "deploy": {
                     "title": "Bereitstellen",
-                    "body": "Die Modelle laufen hinter der Kay-X-API und in unseren Produkten.",
+                    "body": "Die Modelle laufen hinter der Kay-X-API und in Synapse.",
                     "cta": "Kay-X testen"
                 }
             },
@@ -326,7 +326,7 @@
             "paper": "Beitrag {n}"
         },
         "cta": {
-            "title": "<serifi>Kushɛ.</serifi> Bringen wir der KI Ihre Sprache bei.",
+            "title": "<serifi>Kushɛ.</serifi> Geben wir Ihrer App eine Stimme.",
             "body": "Kushɛ heißt auf Krio Hallo. Erzählen Sie uns, mit welcher Sprache Sie arbeiten und was Sie bauen möchten.",
             "primary": "Sprechen Sie mit uns",
             "secondary": "Zu KACCP beitragen"
@@ -376,11 +376,11 @@
         "company": {
             "eyebrow": "Unternehmen",
             "title": "<serif>Gegründet in</serif> Freetown, Sierra Leone",
-            "lead": "GenelineX ist ein in Afrika gegründetes KI-Unternehmen, das die Daten, Modelle und APIs entwickelt, mit denen Software afrikanische Sprachen versteht.",
+            "lead": "GenelineX ist ein in Afrika gegründetes KI-Unternehmen, das KI-Schnittstellen baut: Sprachsteuerung für die Apps, die Menschen schon nutzen, in den Sprachen, die sie sprechen, beginnend mit Krio.",
             "principles": {
                 "mission": {
                     "title": "Mission",
-                    "body": "KI-Infrastruktur aufbauen, mit der afrikanische Unternehmen und Entwickler intelligente Anwendungen auf Weltniveau schaffen."
+                    "body": "Allen Menschen in Afrika ermöglichen, Technologie in ihrer eigenen Sprache per Stimme zu nutzen."
                 },
                 "vision": {
                     "title": "Vision",
@@ -416,7 +416,11 @@
                 "clients": "Betreute Organisationen",
                 "team": "Teammitglieder"
             },
-            "numbersNeeds": "bestätigte, aktuelle Zahlen für jeden dieser Punkte"
+            "numbersNeeds": "bestätigte, aktuelle Zahlen für jeden dieser Punkte",
+            "empty": {
+                "title": "Noch keine Daten",
+                "needs": "Benötigt: {what}"
+            }
         },
         "solutions": {
             "eyebrow": "Lösungen",
@@ -496,7 +500,7 @@
         },
         "contact": {
             "eyebrow": "Kontakt",
-            "title": "<serif>Lassen Sie uns über</serif> Ihre Sprache sprechen",
+            "title": "<serif>Sprechen wir über</serif> Ihre App",
             "lead": "Buchen Sie 30 Minuten mit dem Team. Bringen Sie einen Anwendungsfall, einen Datensatz oder einfach eine Frage mit.",
             "reasons": [
                 {
@@ -505,7 +509,7 @@
                 },
                 {
                     "title": "Projekt planen",
-                    "body": "Ein Sprach- oder Sprachtechnologieprojekt für Ihre Organisation abstecken."
+                    "body": "Planen Sie ein Projekt für Sprachschnittstellen oder Spracherkennung für Ihre Organisation."
                 },
                 {
                     "title": "Bei Daten zusammenarbeiten",
@@ -535,7 +539,7 @@
         "developers": {
             "eyebrow": "Entwickler",
             "title": "<serif>Die Entwicklerplattform</serif> kommt bald",
-            "lead": "APIs für Sprache, Dokumente und Suche in afrikanischen Sprachen, mit Dokumentation und API-Schlüsseln. Wir bereiten sie gerade vor.",
+            "lead": "APIs für Spracherkennung und Sprachschnittstellen in afrikanischen Sprachen, mit Dokumentation und API-Schlüsseln. Wir bereiten sie gerade vor.",
             "waitlist": {
                 "title": "Warteliste für den frühen Zugang",
                 "body": "Hinterlassen Sie Ihre E-Mail-Adresse und was Sie bauen. Wir melden uns, sobald die API verfügbar ist.",

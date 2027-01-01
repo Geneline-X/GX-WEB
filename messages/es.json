@@ -228,7 +228,7 @@
             }
         },
         "footer": {
-            "tagline": "Empresa de IA fundada en África que crea los datos, los modelos y las API para las lenguas africanas.",
+            "tagline": "Empresa de IA fundada en África que crea interfaces de voz para las apps que la gente ya usa, en su propio idioma.",
             "products": "Productos",
             "company": "Empresa",
             "resources": "Recursos",
@@ -293,7 +293,7 @@
                 },
                 "deploy": {
                     "title": "Desplegar",
-                    "body": "Los modelos se sirven con la API de Kay-X y dentro de nuestros productos.",
+                    "body": "Los modelos se sirven a través de la API de Kay-X y dentro de Synapse.",
                     "cta": "Probar Kay-X"
                 }
             },
@@ -326,7 +326,7 @@
             "paper": "Artículo {n}"
         },
         "cta": {
-            "title": "<serifi>Kushɛ.</serifi> Enseñemos tu idioma a la IA.",
+            "title": "<serifi>Kushɛ.</serifi> Démosle voz a tu app.",
             "body": "Kushɛ significa hola en krio. Cuéntanos en qué idioma trabajas y qué quieres construir.",
             "primary": "Habla con nosotros",
             "secondary": "Contribuir a KACCP"
@@ -376,11 +376,11 @@
         "company": {
             "eyebrow": "Empresa",
             "title": "<serif>Fundada en</serif> Freetown, Sierra Leona",
-            "lead": "GenelineX es una empresa de IA fundada en África que crea los datos, los modelos y las API que permiten al software entender las lenguas africanas.",
+            "lead": "GenelineX es una empresa de IA fundada en África que crea interfaces de IA: control por voz para las apps que la gente ya usa, en los idiomas que habla, empezando por el krio.",
             "principles": {
                 "mission": {
                     "title": "Misión",
-                    "body": "Construir infraestructura de IA que permita a empresas y desarrolladores africanos crear aplicaciones inteligentes de nivel mundial."
+                    "body": "Que cualquier persona en África pueda usar la tecnología hablando su propio idioma."
                 },
                 "vision": {
                     "title": "Visión",
@@ -416,7 +416,11 @@
                 "clients": "Organizaciones atendidas",
                 "team": "Miembros del equipo"
             },
-            "numbersNeeds": "cifras confirmadas y actualizadas para cada una de estas"
+            "numbersNeeds": "cifras confirmadas y actualizadas para cada una de estas",
+            "empty": {
+                "title": "Aún no hay datos",
+                "needs": "Necesita: {what}"
+            }
         },
         "solutions": {
             "eyebrow": "Soluciones",
@@ -496,7 +500,7 @@
         },
         "contact": {
             "eyebrow": "Contacto",
-            "title": "<serif>Hablemos de</serif> tu idioma",
+            "title": "<serif>Hablemos de</serif> tu app",
             "lead": "Reserva 30 minutos con el equipo. Trae un caso de uso, un conjunto de datos o simplemente una pregunta.",
             "reasons": [
                 {
@@ -505,7 +509,7 @@
                 },
                 {
                     "title": "Planificar un proyecto",
-                    "body": "Define el alcance de un proyecto de voz o lenguaje para tu organización."
+                    "body": "Define un proyecto de interfaz de voz o de reconocimiento de voz para tu organización."
                 },
                 {
                     "title": "Colaborar en datos",
@@ -535,7 +539,7 @@
         "developers": {
             "eyebrow": "Desarrolladores",
             "title": "<serif>La plataforma para desarrolladores</serif> llega pronto",
-            "lead": "API de voz, documentos y búsqueda para lenguas africanas, con documentación y claves de API. Las estamos preparando.",
+            "lead": "API de voz e interfaces de voz para idiomas africanos, con documentación y claves de API. Las estamos preparando.",
             "waitlist": {
                 "title": "Únete a la lista de espera para el acceso anticipado",
                 "body": "Déjanos tu correo y qué estás construyendo. Te escribiremos cuando abra la API.",

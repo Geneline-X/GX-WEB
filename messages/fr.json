@@ -228,7 +228,7 @@
             }
         },
         "footer": {
-            "tagline": "Entreprise d’IA fondée en Afrique qui construit les données, les modèles et les API pour les langues africaines.",
+            "tagline": "Entreprise d’IA fondée en Afrique, qui crée des interfaces vocales pour les applications que l’on utilise déjà, dans sa propre langue.",
             "products": "Produits",
             "company": "Entreprise",
             "resources": "Ressources",
@@ -293,7 +293,7 @@
                 },
                 "deploy": {
                     "title": "Déployer",
-                    "body": "Les modèles sont servis par l’API Kay-X et intégrés à nos produits.",
+                    "body": "Les modèles sont servis via l’API Kay-X et intégrés à Synapse.",
                     "cta": "Essayer Kay-X"
                 }
             },
@@ -326,7 +326,7 @@
             "paper": "Article {n}"
         },
         "cta": {
-            "title": "<serifi>Kushɛ.</serifi> Apprenons votre langue à l’IA.",
+            "title": "<serifi>Kushɛ.</serifi> Donnons une voix à votre application.",
             "body": "Kushɛ veut dire bonjour en krio. Dites-nous dans quelle langue vous travaillez et ce que vous voulez construire.",
             "primary": "Nous contacter",
             "secondary": "Contribuer à KACCP"
@@ -376,11 +376,11 @@
         "company": {
             "eyebrow": "Entreprise",
             "title": "<serif>Fondée à</serif> Freetown, Sierra Leone",
-            "lead": "GenelineX est une entreprise d’IA fondée en Afrique qui construit les données, les modèles et les API permettant aux logiciels de comprendre les langues africaines.",
+            "lead": "GenelineX est une entreprise d’IA fondée en Afrique qui crée des interfaces IA : le contrôle vocal des applications que l’on utilise déjà, dans les langues que l’on parle, à commencer par le krio.",
             "principles": {
                 "mission": {
                     "title": "Mission",
-                    "body": "Construire une infrastructure d’IA qui permet aux entreprises et développeurs africains de créer des applications intelligentes de niveau mondial."
+                    "body": "Permettre à chacun en Afrique d’utiliser la technologie en parlant sa propre langue."
                 },
                 "vision": {
                     "title": "Vision",
@@ -416,7 +416,11 @@
                 "clients": "Organisations servies",
                 "team": "Membres de l’équipe"
             },
-            "numbersNeeds": "des chiffres confirmés et à jour pour chacun de ces éléments"
+            "numbersNeeds": "des chiffres confirmés et à jour pour chacun de ces éléments",
+            "empty": {
+                "title": "Aucune donnée pour l’instant",
+                "needs": "Nécessite : {what}"
+            }
         },
         "solutions": {
             "eyebrow": "Solutions",
@@ -496,7 +500,7 @@
         },
         "contact": {
             "eyebrow": "Contact",
-            "title": "<serif>Parlons de</serif> votre langue",
+            "title": "<serif>Parlons de</serif> votre application",
             "lead": "Réservez 30 minutes avec l’équipe. Venez avec un cas d’usage, un jeu de données ou simplement une question.",
             "reasons": [
                 {
@@ -505,7 +509,7 @@
                 },
                 {
                     "title": "Planifier un projet",
-                    "body": "Cadrer un projet de parole ou de langue pour votre organisation."
+                    "body": "Définissez un projet d’interface vocale ou de reconnaissance vocale pour votre organisation."
                 },
                 {
                     "title": "Collaborer sur les données",
@@ -535,7 +539,7 @@
         "developers": {
             "eyebrow": "Développeurs",
             "title": "<serif>La plateforme développeurs</serif> arrive bientôt",
-            "lead": "Des API de parole, de documents et de recherche pour les langues africaines, avec documentation et clés API. Nous les préparons.",
+            "lead": "Des API de reconnaissance vocale et d’interfaces vocales pour les langues africaines, avec documentation et clés d’API. Nous les préparons.",
             "waitlist": {
                 "title": "Rejoignez la liste d’attente pour un accès anticipé",
                 "body": "Laissez votre e-mail et ce que vous construisez. Nous vous écrirons à l’ouverture de l’API.",

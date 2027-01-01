@@ -14,7 +14,7 @@ const NUMBERS = ["products", "languages", "clients", "team"] as const
 
 export default function CompanyPage() {
   const t = useTranslations("Pages.company")
-  const empty = useTranslations("Console.empty")
+  const empty = useTranslations("Pages.company.empty")
   const timeline = t.raw("timeline") as Milestone[]
 
   return (

@@ -29,52 +29,65 @@ export function LoomCanvas({ shape = "africa", fit, interactive = false, intro =
     const el = canvas.current
     const box = wrap.current
     if (!el || !box) return
-    let loom: Loom
-    try {
-      loom = new Loom(el, shape)
-    } catch {
-      setFailed(true)
-      return
-    }
-    loomRef.current = loom
-    if (fit) loom.fit = fit
-    loom.still = reduced
-
-    loom.resize()
-    const ro = new ResizeObserver(() => loom.resize())
-    ro.observe(box)
-
-    // Only render while on screen and the tab is visible.
-    let visible = false
-    const sync = () => (visible && !document.hidden ? loom.start() : loom.stop())
-    const io = new IntersectionObserver(([e]) => {
-      visible = e.isIntersecting
-      sync()
-    })
-    io.observe(box)
-    document.addEventListener("visibilitychange", sync)
-
-    if (intro && !reduced) {
-      gsap.to(loom.state, { intro: 1, duration: 2.4, ease: "power3.out", delay: 0.15 })
-    } else {
-      loom.state.intro = 1
-    }
+    let loom: Loom | null = null
+    let ro: ResizeObserver | null = null
+    let broken = false
 
     const onLost = (e: Event) => {
       e.preventDefault()
       setFailed(true)
     }
-    el.addEventListener("webglcontextlost", onLost)
 
-    onReadyRef.current?.(loom)
+    // Built on first view, not on mount: the canvas is display:none on small
+    // screens, so phones never pay for compiling the WebGL scene.
+    const init = () => {
+      let l: Loom
+      try {
+        l = new Loom(el, shape)
+      } catch {
+        broken = true
+        setFailed(true)
+        return
+      }
+      loom = l
+      loomRef.current = l
+      if (fit) l.fit = fit
+      l.still = reduced
+
+      l.resize()
+      ro = new ResizeObserver(() => l.resize())
+      ro.observe(box)
+
+      if (intro && !reduced) {
+        gsap.to(l.state, { intro: 1, duration: 2.4, ease: "power3.out", delay: 0.15 })
+      } else {
+        l.state.intro = 1
+      }
+
+      el.addEventListener("webglcontextlost", onLost)
+      onReadyRef.current?.(l)
+    }
+
+    // Only render while on screen and the tab is visible.
+    let visible = false
+    const sync = () => loom && (visible && !document.hidden ? loom.start() : loom.stop())
+    const io = new IntersectionObserver(([e]) => {
+      visible = e.isIntersecting
+      if (visible && !loom && !broken) init()
+      sync()
+    })
+    io.observe(box)
+    document.addEventListener("visibilitychange", sync)
 
     return () => {
-      ro.disconnect()
+      ro?.disconnect()
       io.disconnect()
       document.removeEventListener("visibilitychange", sync)
       el.removeEventListener("webglcontextlost", onLost)
-      gsap.killTweensOf(loom.state)
-      loom.destroy()
+      if (loom) {
+        gsap.killTweensOf(loom.state)
+        loom.destroy()
+      }
       loomRef.current = null
     }
     // fit is read once; layout changes go through ResizeObserver.

@@ -22,13 +22,22 @@
   text-align: center;
 }
 
+// The heading animates in CSS, not GSAP, so it paints with the HTML instead of
+// waiting for JavaScript: it is the page's largest content.
 .title {
   margin: 0;
   font-size: clamp(2.75rem, 1.6rem + 4.8vw, 5.75rem);
+
+  @include motion-ok {
+    animation: rise 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
 }
 
-.line {
-  padding-bottom: 0.06em;
+@keyframes rise {
+  from {
+    opacity: 0.01;
+    transform: translateY(0.35em);
+  }
 }
 
 .sub {

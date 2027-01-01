@@ -9,14 +9,8 @@ export function PageHero({ eyebrow, title, lead, children }: { eyebrow: string; 
       <Container>
         <Reveal className={styles.heroInner}>
           <Eyebrow>{eyebrow}</Eyebrow>
-          <h1 className={`t-h1 ${styles.heroTitle}`} data-r-lines>
-            {title}
-          </h1>
-          {lead && (
-            <p className="t-lead" data-r>
-              {lead}
-            </p>
-          )}
+          <h1 className={`t-h1 ${styles.heroTitle}`}>{title}</h1>
+          {lead && <p className={`t-lead ${styles.heroLead}`}>{lead}</p>}
           {children}
         </Reveal>
       </Container>

@@ -13,21 +13,25 @@ import { alternates, openGraph } from "@/lib/seo"
 import "../tailwind.css"
 import "@/styles/main.scss"
 
+// Latin alone covers all seven locales (Chinese falls back to system fonts),
+// so the latin-ext files are never downloaded or preloaded.
 const display = Newsreader({
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin"],
   style: ["normal", "italic"],
   axes: ["opsz"],
   variable: "--font-newsreader",
 })
 
 const sans = Schibsted_Grotesk({
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin"],
   variable: "--font-schibsted",
 })
 
+// Small labels only: not worth a preload competing with the page's CSS.
 const mono = Martian_Mono({
-  subsets: ["latin", "latin-ext"],
+  subsets: ["latin"],
   axes: ["wdth"],
+  preload: false,
   variable: "--font-martian",
 })
 

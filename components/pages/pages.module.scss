@@ -17,8 +17,28 @@
   }
 }
 
+// Title and lead animate in CSS, not GSAP, so they paint with the HTML:
+// they are each page's largest content.
+.heroTitle,
+.heroLead {
+  @include motion-ok {
+    animation: rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
 .heroTitle {
   margin: 0;
+}
+
+.heroLead {
+  animation-delay: 0.08s;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0.01;
+    transform: translateY(0.5rem);
+  }
 }
 
 .block {

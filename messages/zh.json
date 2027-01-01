@@ -247,6 +247,7 @@
             "region": "Cookie 同意",
             "text": "我们使用 Cookie 来记住你的语言，并加载我们的预约日历。",
             "settings": "Cookie 设置",
+            "privacyChoices": "你的隐私选择",
             "reject": "全部拒绝",
             "accept": "全部接受",
             "save": "保存偏好",

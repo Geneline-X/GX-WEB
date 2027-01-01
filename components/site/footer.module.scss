@@ -113,6 +113,17 @@
   }
 }
 
+// "Your Privacy Choices": a footer link with the opt-out icon before it.
+.choices {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+
+  svg {
+    flex: none;
+  }
+}
+
 .social {
   display: flex;
   flex-wrap: wrap;

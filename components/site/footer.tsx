@@ -3,7 +3,7 @@ import { Link } from "@/i18n/routing"
 import { EXTERNAL, PRODUCTS } from "@/lib/site"
 import { Logo } from "./logo"
 import { LocaleSelect } from "./locale-select"
-import { CookieSettings } from "./cookie-settings"
+import { CookieSettings, PrivacyChoices } from "./cookie-settings"
 import { SocialIcon } from "./social-icon"
 import styles from "./footer.module.scss"
 
@@ -13,6 +13,9 @@ const SOCIAL = [
   { key: "github", name: "GitHub", href: EXTERNAL.github },
   { key: "facebook", name: "Facebook", href: EXTERNAL.facebook },
   { key: "tiktok", name: "TikTok", href: EXTERNAL.tiktok },
+  { key: "youtube", name: "YouTube", href: EXTERNAL.youtube },
+  { key: "medium", name: "Medium", href: EXTERNAL.medium },
+  { key: "whatsapp", name: "WhatsApp channel", href: EXTERNAL.whatsapp },
 ] as const
 
 export function Footer() {
@@ -78,9 +81,14 @@ export function Footer() {
                 )
               })}
               {col.title === t("footer.legal") && (
-                <li>
-                  <CookieSettings className={styles.linkButton} />
-                </li>
+                <>
+                  <li>
+                    <CookieSettings className={styles.linkButton} />
+                  </li>
+                  <li>
+                    <PrivacyChoices className={`${styles.linkButton} ${styles.choices}`} />
+                  </li>
+                </>
               )}
             </ul>
           </nav>

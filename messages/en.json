@@ -250,6 +250,7 @@
             "region": "Cookie consent",
             "text": "We use cookies to remember your language and to load our booking calendar.",
             "settings": "Cookie settings",
+            "privacyChoices": "Your Privacy Choices",
             "reject": "Reject all",
             "accept": "Accept all",
             "save": "Save preferences",

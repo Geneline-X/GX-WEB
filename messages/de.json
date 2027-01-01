@@ -247,6 +247,7 @@
             "region": "Cookie-Einwilligung",
             "text": "Wir verwenden Cookies, um uns Ihre Sprache zu merken und unseren Buchungskalender zu laden.",
             "settings": "Cookie-Einstellungen",
+            "privacyChoices": "Ihre Datenschutzoptionen",
             "reject": "Alle ablehnen",
             "accept": "Alle akzeptieren",
             "save": "Einstellungen speichern",

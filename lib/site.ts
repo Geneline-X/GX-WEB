@@ -8,6 +8,9 @@ export const EXTERNAL = {
   x: "https://x.com/GenelineX1333",
   facebook: "https://www.facebook.com/profile.php?id=61573120467513",
   tiktok: "https://tiktok.com/@genelinex",
+  youtube: "https://www.youtube.com/@geneline-x",
+  medium: "https://medium.com/@info_33991",
+  whatsapp: "https://whatsapp.com/channel/0029Vafhgrx0LKZDl7NiYU0k",
 } as const
 
 /** Products in stack order, top (apps) to bottom (infrastructure). */

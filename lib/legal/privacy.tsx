@@ -16,8 +16,8 @@ export function PrivacyBody() {
         <h2>1. Introduction</h2>
         <p>
           Geneline-X ("we," "our," or "us") provides a suite of AI-powered intelligence platforms and infrastructure
-          services. This Privacy Policy applies to our website (geneline-x.com), our products including Xplain AI,
-          Genestudio, Kay-X, and our developer interfaces and APIs.
+          services. This Privacy Policy applies to our website (geneline-x.com), our products including Synapse,
+          Kay-X, and our developer interfaces and APIs.
         </p>
         <p>
           By accessing or using our Services, you acknowledge that you have read and understood this Privacy Policy. If

@@ -213,17 +213,15 @@
             "language": "Sprache"
         },
         "products": {
+            "synapse": {
+                "name": "Synapse",
+                "desc": "Sprachsteuerung für Apps, in Ihrer eigenen Sprache"
+            },
             "kayx": {
                 "desc": "Spracherkennung von Krio nach Englisch"
             },
             "kaccp": {
                 "desc": "Offener Krio-Audiokorpus"
-            },
-            "xplain": {
-                "desc": "Dokumenten- und Medienanalyse"
-            },
-            "genestudio": {
-                "desc": "Business-Chatbots ohne Code"
             },
             "infra": {
                 "name": "Infrastruktur",
@@ -492,19 +490,9 @@
                     "body": "GenelineX wurde in Sierra Leone gegründet, um KI-Technologie auf Weltniveau nach Afrika zu bringen."
                 },
                 {
-                    "year": "2023",
-                    "title": "Start von Xplain AI",
-                    "body": "Veröffentlichung unserer Plattform für Dokumentenanalyse, damit Unternehmen Dokumente in großem Umfang verarbeiten können."
-                },
-                {
                     "year": "2024",
                     "title": "Entwicklung von Kay-X",
                     "body": "Beginn der Spracherkennung von Krio nach Englisch – die erste ihrer Art für Sprachen aus Sierra Leone."
-                },
-                {
-                    "year": "2024",
-                    "title": "Veröffentlichung von GeneStudio",
-                    "body": "Start unserer No-Code-Chatbot-Plattform, damit Unternehmen KI ohne eigenes Entwicklerteam nutzen können."
                 },
                 {
                     "year": "2025",
@@ -524,25 +512,25 @@
         "solutions": {
             "eyebrow": "Lösungen",
             "title": "<serif>Gemacht für die Arbeit,</serif> die Ihre Teams schon leisten",
-            "lead": "Werkzeuge für Dokumente, Sprache und Chat, die lokalen Kontext und lokale Sprachen verstehen.",
+            "lead": "Sprach- und Stimmwerkzeuge, die lokalen Kontext und lokale Sprachen verstehen.",
             "uses": "Nutzt",
             "items": [
                 {
                     "category": "Gesundheit",
-                    "title": "Analyse medizinischer Dokumente",
-                    "body": "Verarbeiten Sie Patientenakten, Forschungsarbeiten und klinische Dokumente mit KI-Extraktion und Zusammenfassungen.",
-                    "product": "Xplain",
+                    "title": "Gesundheits-Apps per Stimme",
+                    "body": "Patienten und Gesundheitspersonal bedienen Ihre App mit der Stimme, in ihrer eigenen Sprache.",
+                    "product": "Synapse + Kay-X",
                     "features": [
-                        "Analyse von Patientenakten",
-                        "Forschungssynthese",
-                        "Compliance-Dokumentation"
+                        "Sprachbefehle auf Krio",
+                        "Formulare freihändig",
+                        "Funktioniert in Ihrer bestehenden App"
                     ]
                 },
                 {
                     "category": "Bildung",
                     "title": "Lernassistenten",
                     "body": "Tutoren und Assistenten, die lokalen Kontext und lokale Sprachen verstehen, einschließlich Krio.",
-                    "product": "GeneStudio + Kay-X",
+                    "product": "Synapse + Kay-X",
                     "features": [
                         "Mehrsprachige Unterstützung",
                         "Lehrplangerechte Antworten",
@@ -552,10 +540,10 @@
                 {
                     "category": "Öffentlicher Sektor",
                     "title": "Automatisierung öffentlicher Dienste",
-                    "body": "Schnellere Bürgerdienste durch Dokumentenverarbeitung und Sprachassistenz in lokalen Sprachen.",
+                    "body": "Schnellere Bürgerdienste mit Sprachzugang in lokalen Sprachen.",
                     "product": "Komplette Plattform",
                     "features": [
-                        "Dokumentenprüfung",
+                        "Sprachzugang zu bestehenden Apps",
                         "Sprachbasierte Dienste",
                         "Mehrsprachiger Bürgerservice"
                     ]
@@ -572,24 +560,24 @@
                     ]
                 },
                 {
-                    "category": "Recht",
-                    "title": "Vertragsanalyse",
-                    "body": "Verträge prüfen, Klauseln extrahieren und Risiken markieren – mit Dokumentenanalyse.",
-                    "product": "Xplain",
+                    "category": "Versicherung",
+                    "title": "Schadensmeldung per Stimme",
+                    "body": "Kunden melden Schäden und prüfen Policen, indem sie mit der App sprechen, die sie schon nutzen.",
+                    "product": "Synapse",
                     "features": [
-                        "Klauselextraktion",
-                        "Risikoerkennung",
-                        "Compliance-Prüfungen"
+                        "Schadensmeldung per Stimme",
+                        "Bestätigung vor jeder Aktion",
+                        "Krio und Englisch"
                     ]
                 },
                 {
                     "category": "Logistik",
                     "title": "Betriebsanalyse",
-                    "body": "Versanddokumente, Rechnungen und Betriebsdaten automatisch auslesen.",
-                    "product": "Xplain + APIs",
+                    "body": "Außendienstteams aktualisieren Lieferungen und Bestände per Stimme, ohne die Arbeit zu unterbrechen.",
+                    "product": "Synapse + APIs",
                     "features": [
-                        "Dokumentenverarbeitung",
-                        "Datenextraktion",
+                        "Freihändige Aktualisierungen",
+                        "Sprachbefehle in lokalen Sprachen",
                         "Workflow-Automatisierung"
                     ]
                 }
@@ -604,7 +592,7 @@
             "reasons": [
                 {
                     "title": "Demo ansehen",
-                    "body": "Eine Führung durch Kay-X, Xplain oder GeneStudio mit Ihrem eigenen Material."
+                    "body": "Eine Führung durch Kay-X oder Synapse mit Ihrem eigenen Material."
                 },
                 {
                     "title": "Projekt planen",

@@ -1,8 +1,7 @@
 export const EXTERNAL = {
   kaccp: "https://kaccp.vercel.app",
   kayx: "https://kay-x-entreprise.vercel.app",
-  xplain: "https://xplain-ai.net",
-  genestudio: "https://genistud.io",
+  synapse: "https://geneline-voice-demo.vercel.app",
   infra: "https://gen-x-service-dashboard.vercel.app",
   github: "https://github.com/geneline-x",
   linkedin: "https://www.linkedin.com/company/geneline-x",
@@ -13,8 +12,7 @@ export const EXTERNAL = {
 
 /** Products in stack order, top (apps) to bottom (infrastructure). */
 export const PRODUCTS = [
-  { key: "xplain", layer: "apps", href: EXTERNAL.xplain },
-  { key: "genestudio", layer: "apps", href: EXTERNAL.genestudio },
+  { key: "synapse", layer: "apps", href: EXTERNAL.synapse },
   { key: "kayx", layer: "models", href: EXTERNAL.kayx },
   { key: "kaccp", layer: "data", href: EXTERNAL.kaccp },
   { key: "infra", layer: "infra", href: EXTERNAL.infra },

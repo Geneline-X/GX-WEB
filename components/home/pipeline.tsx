@@ -74,7 +74,7 @@ function Overlay({ step }: { step: StepKey }) {
         {t("shipsTo")}
       </p>
       <ul>
-        {["Kay-X API", "Xplain", "GeneStudio"].map((name) => (
+        {["Kay-X API", "Synapse"].map((name) => (
           <li key={name} translate="no">
             {name}
             <ArrowRight aria-hidden className={styles.shipArrow} />

@@ -49,12 +49,6 @@ export function TermsBody() {
         <h3>3.1 Service Specifics</h3>
         <ul>
           <li>
-            <strong>Xplain AI:</strong> Usage is subject to document volume limits defined in your plan.
-          </li>
-          <li>
-            <strong>Genestudio:</strong> Chatbots created must comply with our content safety guidelines.
-          </li>
-          <li>
             <strong>Kay-X:</strong> Speech-to-text processing is governed by our data privacy standards for low-resource
             languages.
           </li>

@@ -261,17 +261,17 @@
     },
     "Home": {
         "hero": {
-            "title": "<serif>L’IA che parla</serif> l’Africa",
-            "subtitle": "IA vocale, a partire dal krio.",
+            "title": "<serif>Interfacce IA</serif> per l’Africa",
+            "subtitle": "Parla con le tue app nella tua lingua.",
             "primary": "Prova l’API gratis"
         },
         "logos": {
             "label": "Realizzato con"
         },
         "problem": {
-            "title": "<dim>La maggior parte delle IA sente cento lingue.</dim> L’Africa ne parla duemila.",
-            "p1": "I modelli vocali e linguistici imparano da ciò che è scritto online, e la maggior parte delle lingue africane lì quasi non compare. Così i modelli capiscono male chi parla krio, hausa o wolof, o non li capiscono affatto.",
-            "p2": "GenelineX costruisce ciò che manca: registrazioni di parlanti nativi, trascrizioni verificate da un secondo parlante e modelli addestrati e misurati per ogni lingua."
+            "title": "<dim>La maggior parte delle app parla solo inglese.</dim> L’Africa parla duemila lingue.",
+            "p1": "Le app sono pensate per scrivere in poche grandi lingue. In Africa la maggior parte delle persone vive la giornata in krio, hausa, wolof e centinaia di altre lingue, parlate molto più che scritte.",
+            "p2": "GenelineX costruisce il pezzo mancante: il controllo vocale per le app che le persone usano già, nella propria lingua."
         },
         "pipeline": {
             "eyebrow": "La pipeline",

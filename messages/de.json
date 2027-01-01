@@ -261,17 +261,17 @@
     },
     "Home": {
         "hero": {
-            "title": "<serif>KI, die</serif> Afrika spricht",
-            "subtitle": "Sprach-KI, beginnend mit Krio.",
+            "title": "<serif>KI-Schnittstellen</serif> für Afrika",
+            "subtitle": "Sprechen Sie mit Ihren Apps in Ihrer Sprache.",
             "primary": "API kostenlos testen"
         },
         "logos": {
             "label": "Entwickelt mit"
         },
         "problem": {
-            "title": "<dim>Die meisten KIs verstehen hundert Sprachen.</dim> Afrika spricht zweitausend.",
-            "p1": "Spracherkennungs- und Sprachmodelle lernen aus dem, was online geschrieben steht – und die meisten afrikanischen Sprachen kommen dort kaum vor. Deshalb verstehen die Modelle Krio-, Hausa- und Wolof-Sprecher falsch oder gar nicht.",
-            "p2": "GenelineX baut, was fehlt: Aufnahmen von Muttersprachlern, Transkripte, die eine zweite Person prüft, und Modelle, die für jede Sprache trainiert und gemessen werden."
+            "title": "<dim>Die meisten Apps sprechen nur Englisch.</dim> Afrika spricht zweitausend Sprachen.",
+            "p1": "Apps sind zum Tippen in wenigen großen Sprachen gebaut. In Afrika leben die meisten Menschen ihren Alltag auf Krio, Hausa, Wolof und Hunderten weiteren Sprachen, die weit mehr gesprochen als geschrieben werden.",
+            "p2": "GenelineX baut das fehlende Stück: Sprachsteuerung für die Apps, die Menschen schon nutzen, in ihrer eigenen Sprache."
         },
         "pipeline": {
             "eyebrow": "Die Pipeline",

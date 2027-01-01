@@ -261,17 +261,17 @@
     },
     "Home": {
         "hero": {
-            "title": "<serif>IA que fala</serif> a África",
-            "subtitle": "IA de voz, começando pelo krio.",
+            "title": "<serif>Interfaces de IA</serif> para a África",
+            "subtitle": "Fale com seus apps no seu próprio idioma.",
             "primary": "Teste a API grátis"
         },
         "logos": {
             "label": "Construído com"
         },
         "problem": {
-            "title": "<dim>A maioria das IAs ouve cem idiomas.</dim> A África fala dois mil.",
-            "p1": "Os modelos de fala e de linguagem aprendem com o que está escrito na internet, e a maioria das línguas africanas quase não aparece lá. Por isso os modelos entendem mal quem fala krio, hauçá ou wolof, ou nem os entendem.",
-            "p2": "A GenelineX constrói o que falta: gravações de falantes nativos, transcrições revisadas por um segundo falante e modelos treinados e avaliados para cada idioma."
+            "title": "<dim>A maioria dos apps só fala inglês.</dim> A África fala dois mil idiomas.",
+            "p1": "Os apps são feitos para digitar em poucos idiomas grandes. Na África, a maioria das pessoas vive o dia em krio, hauçá, uolofe e centenas de outros idiomas, bem mais falados do que escritos.",
+            "p2": "A GenelineX constrói a peça que falta: controle por voz para os apps que as pessoas já usam, no próprio idioma."
         },
         "pipeline": {
             "eyebrow": "O pipeline",

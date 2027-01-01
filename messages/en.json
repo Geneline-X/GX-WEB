@@ -353,7 +353,6 @@
                 "english": "English",
                 "both": "Both"
             },
-            "console": "Console",
             "api": "API docs",
             "tabs": {
                 "label": "Result",
@@ -364,7 +363,18 @@
             "outputEmpty": "Your transcript will appear here.",
             "notConnected": "Live results aren’t connected here yet. Try it on",
             "placeholder": "Type in Krio, or press the mic to speak…",
-            "fieldLabel": "Krio text"
+            "fieldLabel": "Krio text",
+            "working": "Transcribing…",
+            "problems": {
+                "denied": "Microphone access is blocked. Allow it in your browser’s site settings, then try again.",
+                "unsupported": "This browser can’t record audio. Upload a file instead.",
+                "badFile": "That file couldn’t be read as audio. Try a WAV, MP3, M4A or WebM file.",
+                "tooLarge": "That clip is over 10 MB. Try a shorter one.",
+                "tooLong": "That’s over 500 characters. Try something shorter.",
+                "credits": "The demo is out of credits for now. Try again later.",
+                "busy": "Lots of people are trying this right now. Wait a moment and try again.",
+                "failed": "Something went wrong. Try again."
+            }
         }
     },
     "Console": {

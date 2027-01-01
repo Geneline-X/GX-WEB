@@ -359,7 +359,18 @@
             "outputEmpty": "Tu transcripción aparecerá aquí.",
             "notConnected": "Los resultados en vivo aún no están conectados aquí. Pruébalo en",
             "placeholder": "Escribe en krio o pulsa el micrófono para hablar…",
-            "fieldLabel": "Texto en krio"
+            "fieldLabel": "Texto en krio",
+            "working": "Transcribiendo…",
+            "problems": {
+                "denied": "El acceso al micrófono está bloqueado. Permítelo en la configuración del sitio de tu navegador y vuelve a intentarlo.",
+                "unsupported": "Este navegador no puede grabar audio. Sube un archivo en su lugar.",
+                "badFile": "No se pudo leer ese archivo como audio. Prueba con un archivo WAV, MP3, M4A o WebM.",
+                "tooLarge": "Ese clip supera los 10 MB. Prueba con uno más corto.",
+                "tooLong": "Son más de 500 caracteres. Prueba con algo más corto.",
+                "credits": "La demo se ha quedado sin créditos por ahora. Inténtalo más tarde.",
+                "busy": "Mucha gente lo está probando ahora. Espera un momento y vuelve a intentarlo.",
+                "failed": "Algo salió mal. Inténtalo de nuevo."
+            }
         }
     },
     "Console": {

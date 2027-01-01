@@ -350,7 +350,6 @@
                 "english": "Englisch",
                 "both": "Beides"
             },
-            "console": "Konsole",
             "api": "API-Dokumentation",
             "tabs": {
                 "label": "Ergebnis",
@@ -360,7 +359,18 @@
             "outputEmpty": "Ihr Transkript erscheint hier.",
             "notConnected": "Live-Ergebnisse sind hier noch nicht angebunden. Probieren Sie es auf",
             "placeholder": "Auf Krio tippen oder zum Sprechen das Mikrofon drücken…",
-            "fieldLabel": "Krio-Text"
+            "fieldLabel": "Krio-Text",
+            "working": "Wird transkribiert…",
+            "problems": {
+                "denied": "Der Mikrofonzugriff ist blockiert. Erlauben Sie ihn in den Website-Einstellungen Ihres Browsers und versuchen Sie es erneut.",
+                "unsupported": "Dieser Browser kann kein Audio aufnehmen. Laden Sie stattdessen eine Datei hoch.",
+                "badFile": "Diese Datei konnte nicht als Audio gelesen werden. Versuchen Sie eine WAV-, MP3-, M4A- oder WebM-Datei.",
+                "tooLarge": "Der Clip ist größer als 10 MB. Versuchen Sie einen kürzeren.",
+                "tooLong": "Das sind mehr als 500 Zeichen. Versuchen Sie etwas Kürzeres.",
+                "credits": "Die Demo hat gerade keine Credits mehr. Versuchen Sie es später erneut.",
+                "busy": "Gerade probieren es viele aus. Warten Sie kurz und versuchen Sie es erneut.",
+                "failed": "Etwas ist schiefgelaufen. Versuchen Sie es erneut."
+            }
         }
     },
     "Console": {

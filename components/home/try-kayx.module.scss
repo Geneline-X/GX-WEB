@@ -380,6 +380,46 @@
   }
 }
 
+// While a request runs, the placeholders breathe.
+.slot[data-working] {
+  animation: working 1.2s ease-in-out infinite alternate;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes working {
+  to {
+    opacity: 0.45;
+  }
+}
+
+.result,
+.json {
+  margin: 0;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg-raised);
+}
+
+.result {
+  min-height: 96px;
+  font-size: 15px;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.json {
+  max-height: 220px;
+  overflow: auto;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
 .message {
   position: absolute;
   inset: 0;

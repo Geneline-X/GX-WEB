@@ -350,7 +350,6 @@
                 "english": "英语",
                 "both": "两者"
             },
-            "console": "控制台",
             "api": "API 文档",
             "tabs": {
                 "label": "结果",
@@ -360,7 +359,18 @@
             "outputEmpty": "转写结果将显示在这里。",
             "notConnected": "此处尚未接入实时结果。请前往",
             "placeholder": "用克里奥语输入，或点击麦克风说话…",
-            "fieldLabel": "克里奥语文本"
+            "fieldLabel": "克里奥语文本",
+            "working": "正在转写…",
+            "problems": {
+                "denied": "麦克风权限已被阻止。请在浏览器的网站设置中允许后重试。",
+                "unsupported": "此浏览器无法录音，请改为上传文件。",
+                "badFile": "无法将该文件读取为音频。请尝试 WAV、MP3、M4A 或 WebM 文件。",
+                "tooLarge": "这段音频超过 10 MB，请换一段更短的。",
+                "tooLong": "超过 500 个字符，请缩短一些。",
+                "credits": "演示额度暂时用完了，请稍后再试。",
+                "busy": "现在试用的人很多，请稍等片刻再试。",
+                "failed": "出了点问题，请重试。"
+            }
         }
     },
     "Console": {
